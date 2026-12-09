@@ -1,0 +1,7 @@
+size_tier,tier_order,min_assets_usd,max_assets_usd,reachability,why
+Under $250M,1,0,250000000,0.20,Too small for a direct deal; reach through a processor or league
+$250M-$1B,2,250000000,1000000000,0.60,Reachable but small card volume
+$1B-$10B,3,1000000000,10000000000,1.00,Sweet spot: real volume and Durbin-exempt interchange
+$10B-$50B,4,10000000000,50000000000,0.60,Covered by Durbin; larger RFP processes
+$50B-$250B,5,50000000000,250000000000,0.25,Regional giants with long network contracts
+Over $250B,6,250000000000,100000000000000,0.05,Largest issuers: locked into multi-year global network deals

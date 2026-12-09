@@ -1,0 +1,6 @@
+component,weight,what_it_measures
+scale,0.30,Estimated annual card volume (debit plus credit purchase value)
+growth,0.25,3-year growth of card loans and checking balances
+reachability,0.20,How likely the institution is to switch networks (size tier)
+engagement,0.15,Card loans as a share of all loans (how card-focused the book is)
+credit_quality,0.10,Low credit card charge-off rate

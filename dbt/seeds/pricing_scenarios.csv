@@ -1,0 +1,10 @@
+scenario_id,regulatory_scenario,deal_offer,covered_debit_fee_usd,exempt_debit_fee_usd,incentive_rate_debit,incentive_rate_credit,exempt_fee_uplift_usd,description
+A1,Cap stays (21c + 5bp),Lean,0.23,0.51,0.0002,0.0002,0.00,Fed 2024 averages: covered 23c and exempt 51c per transaction (all networks); network pays 2bp incentive and no exempt fee uplift
+A2,Cap stays (21c + 5bp),Standard,0.23,0.51,0.0004,0.0004,0.01,Same interchange; network pays 4bp incentive and +1c exempt interchange
+A3,Cap stays (21c + 5bp),Aggressive,0.23,0.51,0.0006,0.0006,0.02,Same interchange; network pays 6bp incentive and +2c exempt interchange
+B1,Cap cut to 14.4c + 4bp,Lean,0.174,0.51,0.0002,0.0002,0.00,Fed 2023 proposal: 14.4c + 4bp of $43.71 + 1.3c fraud = 17.4c for covered issuers
+B2,Cap cut to 14.4c + 4bp,Standard,0.174,0.51,0.0004,0.0004,0.01,Proposal cap; 4bp incentive and +1c exempt interchange
+B3,Cap cut to 14.4c + 4bp,Aggressive,0.174,0.51,0.0006,0.0006,0.02,Proposal cap; 6bp incentive and +2c exempt interchange
+C1,Cap struck down,Lean,0.37,0.51,0.0002,0.0002,0.00,ASSUMPTION: covered fees drift halfway back to exempt levels (37c) if courts vacate the cap
+C2,Cap struck down,Standard,0.37,0.51,0.0004,0.0004,0.01,Cap vacated; 4bp incentive and +1c exempt interchange
+C3,Cap struck down,Aggressive,0.37,0.51,0.0006,0.0006,0.02,Cap vacated; 6bp incentive and +2c exempt interchange

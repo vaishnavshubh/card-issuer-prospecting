@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: stg_fdic__financials
+    columns:
+      - name: total_assets_usd
+        data_tests: [not_null]
+  - name: stg_ncua__quarterly
+    columns:
+      - name: total_assets_usd
+        data_tests: [not_null]
+  - name: stg_fed__regii_exemption
+    columns:
+      - name: institution_id
+        data_tests: [unique]

@@ -1,0 +1,15 @@
+assumption,value,unit,source_or_label
+credit_interchange_rate,0.0200,share of value,ASSUMPTION: typical blended US credit interchange; not regulated by Reg II
+debit_avg_ticket_usd,43.71,usd,Fed Payments Study 2024: non-prepaid debit $4.34T / 99.3B transactions
+credit_avg_ticket_usd,96.00,usd,Fed Payments Study 2024: general-purpose credit average
+national_debit_txns,99300000000,transactions per year,Fed Payments Study 2024: non-prepaid debit
+national_credit_value_usd,6170000000000,usd per year,Fed Payments Study 2024: general-purpose credit
+network_fee_rate_debit,0.0013,share of value,ASSUMPTION: network assessment plus processing fees paid by the issuer
+network_fee_rate_credit,0.0014,share of value,ASSUMPTION: network assessment plus processing fees paid by the issuer
+network_cost_rate,0.0004,share of value,ASSUMPTION: network's own cost to process volume
+migration_cost_fixed_usd,250000,usd one-time,ASSUMPTION: issuer project cost to switch networks (reissue and integration)
+migration_cost_per_card_usd,4.00,usd one-time per card,ASSUMPTION: plastic reissue and mailing per card
+cards_per_checking_account,0.85,ratio,ASSUMPTION: debit cards issued per checking account
+deal_years,5,years,ASSUMPTION: typical network deal length used to spread one-time costs
+min_institution_assets_usd,100000000,usd,Scoring universe floor: institutions under $100M are left out of the prospect list
+switching_hurdle_pct,0.03,share of card interchange,ASSUMPTION: issuers switch only if the deal lifts yearly card interchange revenue by at least 3% after migration costs

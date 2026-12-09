@@ -1,0 +1,33 @@
+name: card_issuer_prospecting
+version: "1.0.0"
+profile: card_issuer_prospecting
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  card_issuer_prospecting:
+    staging:
+      +materialized: view
+      +schema: staging
+    intermediate:
+      +materialized: view
+      +schema: staging
+    marts:
+      +materialized: table
+      +schema: marts
+
+seeds:
+  card_issuer_prospecting:
+    +schema: assumptions
+    size_tiers:
+      +column_types:
+        min_assets_usd: "{{ 'float64' if target.type == 'bigquery' else 'double' }}"
+        max_assets_usd: "{{ 'float64' if target.type == 'bigquery' else 'double' }}"
+    model_assumptions:
+      +column_types:
+        value: "{{ 'float64' if target.type == 'bigquery' else 'double' }}"

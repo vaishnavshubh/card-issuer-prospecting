@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Raw public files loaded as text by src/04_load_duckdb.py or cloudshell/load_bigquery.sh.
+    schema: raw
+    tables:
+      - name: fdic_financials
+        description: FDIC BankFind financials, one row per bank per quarter. Dollars in thousands.
+      - name: fdic_institutions
+        description: FDIC BankFind institution attributes.
+      - name: ncua_quarterly
+        description: NCUA 5300 call report accounts we use, one row per credit union per quarter. Whole dollars.
+      - name: ncua_institutions
+        description: NCUA credit union names and locations (latest quarter seen).
+      - name: regii_exemption_list
+        description: Federal Reserve Regulation II small-issuer exemption list (2026, assets as of 31 Dec 2025).
+      - name: regii_avg_interchange
+        description: Federal Reserve average debit interchange fee by network, covered vs exempt.
+      - name: frps_topline
+        description: Federal Reserve Payments Study national top-line volumes, 2015-2024.

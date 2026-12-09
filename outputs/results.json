@@ -1,0 +1,80 @@
+{
+  "h1": {
+    "mid_median_card_cagr": 0.0312752205221416,
+    "small_median_card_cagr": 0.012246656686067503,
+    "large_median_card_cagr": 0.035775240219543925,
+    "mid_vs_small_econ_p": 2.92053595127184e-299,
+    "mid_vs_large_econ_p": 4.90962087212003e-15,
+    "mid_median_econ": 64.07906882597322,
+    "large_median_econ": 70.94634168318615,
+    "small_median_econ": 40.83506037123806,
+    "mid_share_of_top_250": 0.964,
+    "mid_institutions": 1356
+  },
+  "h3": {
+    "reachable_institutions": 5495,
+    "reachable_volume_usd": 1694291144536.7156,
+    "top10pct_share": 0.7210824162742225,
+    "top20pct_share": 0.8273574606457251,
+    "institutions_for_80pct": 915
+  },
+  "h2": {
+    "covered|Aggressive|Cap cut to 14.4c + 4bp": 0.6951871657754011,
+    "covered|Aggressive|Cap stays (21c + 5bp)": 0.6684491978609626,
+    "covered|Aggressive|Cap struck down": 0.6310160427807486,
+    "covered|Lean|Cap cut to 14.4c + 4bp": 0.22994652406417113,
+    "covered|Lean|Cap stays (21c + 5bp)": 0.0962566844919786,
+    "covered|Lean|Cap struck down": 0.0,
+    "covered|Standard|Cap cut to 14.4c + 4bp": 0.5561497326203209,
+    "covered|Standard|Cap stays (21c + 5bp)": 0.5080213903743316,
+    "covered|Standard|Cap struck down": 0.40106951871657753,
+    "exempt|Aggressive|Cap cut to 14.4c + 4bp": 0.4623156744948116,
+    "exempt|Aggressive|Cap stays (21c + 5bp)": 0.4623156744948116,
+    "exempt|Aggressive|Cap struck down": 0.4623156744948116,
+    "exempt|Lean|Cap cut to 14.4c + 4bp": 0.0,
+    "exempt|Lean|Cap stays (21c + 5bp)": 0.0,
+    "exempt|Lean|Cap struck down": 0.0,
+    "exempt|Standard|Cap cut to 14.4c + 4bp": 0.1198798470780994,
+    "exempt|Standard|Cap stays (21c + 5bp)": 0.1198798470780994,
+    "exempt|Standard|Cap struck down": 0.1198798470780994
+  },
+  "sensitivity": {
+    "draws": 1000,
+    "median_top100_overlap": 0.73,
+    "p10_top100_overlap": 0.5,
+    "median_spearman": 0.9730951284088178
+  },
+  "clustering": {
+    "k": 6,
+    "adjusted_rand_vs_size_tier": 0.38589186914545587
+  },
+  "universe": {
+    "active_institutions": 8613,
+    "banks": 4314,
+    "credit_unions": 4299,
+    "scored": 5550,
+    "covered": 264,
+    "exempt": 8349
+  },
+  "top250": {
+    "banks": 91,
+    "credit_unions": 159,
+    "exempt": 238,
+    "est_card_volume_usd": 280018891250.1687,
+    "median_assets_usd": 2993719296.0
+  },
+  "standard_offer": {
+    "A2": {
+      "deals_that_work": 573,
+      "network_margin_usd": 1530601788.5068226
+    },
+    "B2": {
+      "deals_that_work": 583,
+      "network_margin_usd": 2157050205.0067964
+    },
+    "C2": {
+      "deals_that_work": 547,
+      "network_margin_usd": 862313781.2527863
+    }
+  }
+}

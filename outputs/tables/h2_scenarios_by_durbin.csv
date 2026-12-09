@@ -1,0 +1,19 @@
+regulatory_scenario,deal_offer,durbin_status,institutions,deals_that_work,network_margin_from_working_deals_usd,share_that_work
+Cap cut to 14.4c + 4bp,Aggressive,covered,187,130.0,186587917.67700306,0.6951871657754011
+Cap cut to 14.4c + 4bp,Aggressive,exempt,3662,1693.0,219213314.12485272,0.4623156744948116
+Cap cut to 14.4c + 4bp,Lean,covered,187,43.0,118756058.97084218,0.22994652406417113
+Cap cut to 14.4c + 4bp,Lean,exempt,3662,0.0,0.0,0.0
+Cap cut to 14.4c + 4bp,Standard,covered,187,104.0,156689882.09494516,0.5561497326203209
+Cap cut to 14.4c + 4bp,Standard,exempt,3662,439.0,144351744.08611658,0.1198798470780994
+Cap stays (21c + 5bp),Aggressive,covered,187,125.0,127999700.0211164,0.6684491978609626
+Cap stays (21c + 5bp),Aggressive,exempt,3662,1693.0,219213314.12485272,0.4623156744948116
+Cap stays (21c + 5bp),Lean,covered,187,18.0,58755331.88345926,0.0962566844919786
+Cap stays (21c + 5bp),Lean,exempt,3662,0.0,0.0,0.0
+Cap stays (21c + 5bp),Standard,covered,187,95.0,153949167.29400313,0.5080213903743316
+Cap stays (21c + 5bp),Standard,exempt,3662,439.0,144351744.08611658,0.1198798470780994
+Cap struck down,Aggressive,covered,187,118.0,118645404.73402344,0.6310160427807486
+Cap struck down,Aggressive,exempt,3662,1693.0,219213314.12485272,0.4623156744948116
+Cap struck down,Lean,covered,187,0.0,0.0,0.0
+Cap struck down,Lean,exempt,3662,0.0,0.0,0.0
+Cap struck down,Standard,covered,187,75.0,133199024.50956316,0.40106951871657753
+Cap struck down,Standard,exempt,3662,439.0,144351744.08611658,0.1198798470780994

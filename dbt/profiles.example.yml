@@ -1,0 +1,18 @@
+# Copy to ~/.dbt/profiles.yml (never commit the real file).
+# duckdb: local test warehouse; bigquery: signs in with your own Google account
+# (in Cloud Shell this works with no key file).
+card_issuer_prospecting:
+  target: duckdb
+  outputs:
+    duckdb:
+      type: duckdb
+      path: ../data/warehouse.duckdb
+      threads: 4
+    bigquery:
+      type: bigquery
+      method: oauth
+      project: "{{ env_var('GCP_PROJECT_ID') }}"
+      dataset: card_prospecting
+      location: US
+      threads: 4
+      maximum_bytes_billed: 1000000000   # 1 GB cap per query: a safety net

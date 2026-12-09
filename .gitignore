@@ -1,0 +1,33 @@
+# data
+data/raw/
+data/interim/
+*.duckdb
+*.duckdb.wal
+
+# python / dbt
+.venv*/
+__pycache__/
+*.pyc
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+logs/
+
+# credentials and personal settings: never commit
+profiles.yml
+!dbt/profiles.example.yml
+*.json.key
+*credentials*.json
+*service-account*.json
+*sa-key*.json
+.env
+.env.*
+gcloud/
+.config/
+
+# local-only study docs
+docs/rebuild-guide.md
+
+# OS
+.DS_Store
+_site/

@@ -1,0 +1,41 @@
+version: 2
+
+models:
+  - name: dim_institution
+    description: One row per bank or credit union that filed in June 2026.
+    columns:
+      - name: institution_id
+        description: "B-<FDIC cert> for banks, C-<NCUA charter> for credit unions."
+        data_tests: [unique, not_null]
+      - name: institution_type
+        data_tests:
+          - accepted_values:
+              arguments: {values: ['Bank', 'Credit union']}
+      - name: durbin_status
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments: {values: ['covered', 'exempt']}
+      - name: size_tier
+        data_tests: [not_null]
+      - name: est_card_volume_usd
+        description: ESTIMATE. National 2024 volumes shared out by balance-sheet size.
+        data_tests: [not_null]
+
+  - name: fct_institution_quarter
+    description: Quarterly history, Dec 2019 to Jun 2026.
+
+  - name: mart_prospect_score
+    description: Weighted prospect score (0-100) and rank for institutions with at least $100M in assets.
+    columns:
+      - name: institution_id
+        data_tests: [unique, not_null]
+      - name: prospect_score
+        data_tests: [not_null]
+
+  - name: mart_deal_scenarios
+    description: Deal economics per prospect for 9 scenarios. Inputs are labeled assumptions.
+  - name: mart_segment_summary
+    description: Segment roll-up (size tier x Durbin status x institution type).
+  - name: mart_scenario_summary
+    description: Scenario results rolled up by segment.
