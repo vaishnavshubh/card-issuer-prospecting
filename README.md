@@ -5,7 +5,7 @@
 **Answer in one paragraph.** Mid-size institutions with $1B to $10B in assets are the place to start: they hold 241 of the top 250 prospects, grow their card books more than twice as fast as smaller institutions, and are small enough to switch networks. Prospects are highly concentrated: the top 20% of reachable institutions hold about 83% of their estimated card volume, so a focused list of about 900 names covers 80% of the opportunity. The pitch must differ by Durbin status. Debit-cap-covered issuers respond to cash incentives (and more so if the Fed cuts the cap), while Durbin-exempt issuers barely move for incentives alone and need a better interchange rate. Every pricing input is a labeled, adjustable assumption.
 
 - **Case study:** https://vaishnavshubh.github.io/card-issuer-prospecting/
-- **Dashboard:** Looker Studio on BigQuery (link added when published)
+- **Dashboard:** [Live Data Studio dashboard](https://datastudio.google.com/reporting/3641876d-a56b-4fb7-b1eb-3eab1520eca4) on the BigQuery marts
 - **Methodology:** [docs/methodology.md](docs/methodology.md) · **Dashboard spec:** [docs/dashboard-spec.md](docs/dashboard-spec.md) · **Pitch one-pager:** [docs/pitch-one-pager.md](docs/pitch-one-pager.md)
 
 ## Stack

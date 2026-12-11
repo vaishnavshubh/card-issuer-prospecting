@@ -1,0 +1,7 @@
+KPI	Formula	Warning sign	Order
+Active card rate	Cards with 1+ purchase in 90 days / cards issued	Below 60% after month 6	1
+Spend per active card	Monthly purchase value / active cards	Flat or falling vs before migration	2
+Volume retention	Monthly volume after migration / baseline	Below 95% at month 3	3
+Approval rate	Approved / attempted authorizations	Below the issuer's previous network	4
+Fraud loss rate	Fraud losses / purchase value x 10,000 (bps)	Above network average	5
+Incentive payback	Cumulative network margin / incentives paid	Below 1.0 at the deal's midpoint	6

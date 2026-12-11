@@ -19,7 +19,7 @@ OUT = ROOT / "_site"
 TBL = ROOT / "outputs" / "tables"
 SITE_URL = "https://vaishnavshubh.github.io/card-issuer-prospecting/"
 REPO = "https://github.com/vaishnavshubh/card-issuer-prospecting"
-DASHBOARD_URL = ""   # Looker Studio link, added once published
+DASHBOARD_URL = "https://datastudio.google.com/reporting/3641876d-a56b-4fb7-b1eb-3eab1520eca4"   # Data Studio (formerly Looker Studio) report
 OUT.mkdir(exist_ok=True)
 
 profile = json.loads((ROOT / "site" / "profile.json").read_text())
@@ -167,7 +167,7 @@ skills = ["dbt", "BigQuery", "SQL", "Data modeling", "Data testing", "DuckDB", "
           "Google Cloud Shell", "GitHub Actions", "B2B strategy", "Data storytelling"]
 skills_html = "".join(f"<span>{s}</span>" for s in skills)
 
-dash_link = (f'<a href="{DASHBOARD_URL}">Looker Studio dashboard</a>' if DASHBOARD_URL
+dash_link = (f'<a href="{DASHBOARD_URL}">Live dashboard (Data Studio)</a>' if DASHBOARD_URL
              else "Looker Studio dashboard (in progress)")
 who = (f'<b>{esc(profile["name"])}</b><a href="{profile["linkedin"]}">LinkedIn</a><a href="{profile["github"]}">GitHub</a>'
        f'<a href="{profile["portfolio"]}">Portfolio</a><a href="mailto:{profile["email"]}">{esc(profile["email"])}</a>')
@@ -206,6 +206,7 @@ page = f"""<!DOCTYPE html>
     <div class="who">{who}</div>
     <h1>Card Issuer Prospecting: <span>who to sign, and on what terms</span></h1>
     <p>A payments network wants more US banks and credit unions to issue cards on its rails. I ranked every active institution with public regulatory data, then priced the deal from both sides under three outcomes of the Durbin debit-cap court fight. Independent study, December 2026.</p>
+    {('<p><a href="' + DASHBOARD_URL + '">Open the live dashboard (Data Studio) &rarr;</a></p>') if DASHBOARD_URL else ''}
    </div>
    <div class="facts">
     <h4>Key numbers</h4>
