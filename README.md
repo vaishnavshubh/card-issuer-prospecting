@@ -25,7 +25,7 @@ A card network earns fees on every purchase made with cards on its rails, so it 
 
 ## Who this README is for
 
-- **Recruiters and business readers:** the [case study](https://vaishnavshubh.github.io/card-issuer-prospecting/) tells the story in two minutes, the [dashboard](https://datastudio.google.com/reporting/3641876d-a56b-4fb7-b1eb-3eab1520eca4) lets you explore it, and the [pitch one-pager](docs/pitch-one-pager.md) shows what I would hand the network's partnerships lead.
+- **Business and non-technical readers:** the [case study](https://vaishnavshubh.github.io/card-issuer-prospecting/) tells the story in two minutes, the [dashboard](https://datastudio.google.com/reporting/3641876d-a56b-4fb7-b1eb-3eab1520eca4) lets you explore it, and the [pitch one-pager](docs/pitch-one-pager.md) shows what I would hand the network's partnerships lead.
 - **Technical reviewers:** start with the [methodology](docs/methodology.md) (every formula and assumption), then the [code guide](#code-guide) below.
 
 ## Tech stack
